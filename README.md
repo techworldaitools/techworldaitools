@@ -1,6 +1,6 @@
 # TechWorld AI Tools
 
-Discover 1,937 AI tools in 18 categories — many free, no sign-up needed.
+Discover 1,936 AI tools in 18 categories — many free, no sign-up needed.
 
 👉 Explore the directory: https://techworldaitools.com/
 
