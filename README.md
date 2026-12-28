@@ -18,3 +18,5 @@ Dec 26, 2026: Saturday weekend build — prototype with free, no-sign-up coding 
 
 Dec 27, 2026: Sunday reset before the last week of 2026 - audit one paid AI tool, test its free twin, and keep a one-page shortlist for January. Browse 1,934 AI tools in 18 categories at https://techworldaitools.com/
 
+Dec 28, 2026: Last Monday of 2026 — pick 3 free AI tools to carry into January and test a free twin before renewing a paid subscription. Browse 1,924 AI tools in 18 categories, many free with no sign-up needed for many, at https://techworldaitools.com/
+
