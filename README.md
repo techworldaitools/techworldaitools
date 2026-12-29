@@ -20,3 +20,5 @@ Dec 27, 2026: Sunday reset before the last week of 2026 - audit one paid AI tool
 
 Dec 28, 2026: Last Monday of 2026 — pick 3 free AI tools to carry into January and test a free twin before renewing a paid subscription. Browse 1,924 AI tools in 18 categories, many free with no sign-up needed for many, at https://techworldaitools.com/
 
+
+Dec 29, 2026: 3 days left in 2026 — build your 2027 free AI starter stack. Audit subscriptions and test a free twin before January renewals. Browse 1,939 AI tools in 18 categories, many free with no sign-up needed, at https://techworldaitools.com/
